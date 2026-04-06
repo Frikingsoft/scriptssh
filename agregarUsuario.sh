@@ -20,6 +20,8 @@ while [ "$opcion" != "0" ];do
 	case $opcion in 
 		1) crear_usuario
 		;;
+        2)
+        ;;
 	esac
 done
 
